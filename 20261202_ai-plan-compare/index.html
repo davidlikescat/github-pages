@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 구독 플랜 비교</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --line: #d2d2d7;
+    --accent: #0071e3;
+    --claude: #c15f3c;
+    --gpt: #10a37f;
+    --gemini: #4285f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --bg-alt: #1d1d1f;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --line: #424245;
+      --accent: #2997ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Apple SD Gothic Neo", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.47;
+  }
+  header {
+    text-align: center;
+    padding: 80px 24px 40px;
+  }
+  header .eyebrow {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 0 0 8px;
+  }
+  header h1 {
+    font-size: clamp(34px, 6vw, 56px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.07;
+    margin: 0 0 12px;
+  }
+  header p {
+    font-size: 19px;
+    color: var(--muted);
+    margin: 0;
+  }
+  main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 16px 80px;
+  }
+  .card {
+    background: var(--bg-alt);
+    border-radius: 24px;
+    padding: 12px 8px;
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+  }
+  th, td {
+    padding: 18px 20px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+  }
+  tbody tr:last-child th, tbody tr:last-child td { border-bottom: none; }
+  thead th {
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    border-bottom: 1px solid var(--line);
+  }
+  thead th span.dot {
+    display: inline-block;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+  }
+  tbody th {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+    width: 110px;
+  }
+  td .plan { font-size: 17px; font-weight: 600; display: block; }
+  td .price { font-size: 15px; color: var(--text); }
+  td .note { font-size: 13px; color: var(--muted); display: block; margin-top: 2px; }
+  td.none { color: var(--muted); font-size: 15px; }
+  .foot {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 28px 8px 0;
+    line-height: 1.6;
+  }
+  .points {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .point {
+    background: var(--bg-alt);
+    border-radius: 20px;
+    padding: 24px;
+  }
+  .point h3 { font-size: 17px; margin: 0 0 6px; font-weight: 600; }
+  .point p { font-size: 14px; color: var(--muted); margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">AI Subscription Plans</p>
+  <h1>Claude, ChatGPT, Gemini.<br>가격대로 한눈에.</h1>
+  <p>2026년 12월 기준 / 월 USD / 미국 가격</p>
+</header>
+
+<main>
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th><span class="dot" style="background:var(--claude)"></span>Claude</th>
+          <th><span class="dot" style="background:var(--gpt)"></span>ChatGPT</th>
+          <th><span class="dot" style="background:var(--gemini)"></span>Gemini</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>Free</th>
+          <td><span class="plan">Free</span><span class="price">$0</span></td>
+          <td><span class="plan">Free</span><span class="price">$0</span></td>
+          <td><span class="plan">Free</span><span class="price">$0</span><span class="note">컨텍스트 32K</span></td>
+        </tr>
+        <tr>
+          <th>입문</th>
+          <td class="none">없음</td>
+          <td><span class="plan">Go</span><span class="price">$8</span></td>
+          <td><span class="plan">AI Plus</span><span class="price">$4.99 ~ $7.99</span><span class="note">출처별 가격 상이</span></td>
+        </tr>
+        <tr>
+          <th>표준</th>
+          <td><span class="plan">Pro</span><span class="price">$20</span><span class="note">연간 결제 시 월 $17</span></td>
+          <td><span class="plan">Plus</span><span class="price">$20</span></td>
+          <td><span class="plan">AI Pro</span><span class="price">$19.99</span><span class="note">Free의 4배, 5TB 저장공간</span></td>
+        </tr>
+        <tr>
+          <th>고급</th>
+          <td><span class="plan">Max 5x</span><span class="price">$100</span><span class="note">Pro의 5배</span></td>
+          <td class="none">없음</td>
+          <td><span class="plan">AI Ultra</span><span class="price">$100</span><span class="note">Pro의 5배</span></td>
+        </tr>
+        <tr>
+          <th>최상위</th>
+          <td><span class="plan">Max 20x</span><span class="price">$200</span><span class="note">Pro의 20배</span></td>
+          <td><span class="plan">Pro</span><span class="price">$200</span></td>
+          <td><span class="plan">AI Ultra</span><span class="price">$200</span><span class="note">Pro의 20배</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="points">
+    <div class="point">
+      <h3>같은 가격 구조</h3>
+      <p>세 서비스 모두 $20, $100, $200 중심. ChatGPT만 $100 티어가 없습니다.</p>
+    </div>
+    <div class="point">
+      <h3>저가 티어</h3>
+      <p>ChatGPT Go와 Gemini AI Plus가 해당. Claude에는 없습니다.</p>
+    </div>
+    <div class="point">
+      <h3>Gemini는 번들</h3>
+      <p>Google One 저장공간이 함께 제공됩니다.</p>
+    </div>
+  </div>
+
+  <p class="foot">
+    사용량 한도는 업체가 수치를 공개하지 않아 상대 배수로만 표기했습니다.<br>
+    한국 결제 가격은 부가세와 환율로 다를 수 있습니다. 결제 전 각 서비스에서 확인하세요.
+  </p>
+</main>
+</body>
+</html>
